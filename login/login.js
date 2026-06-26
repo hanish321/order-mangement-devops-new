@@ -1,0 +1,4 @@
+abcd()
+{
+    console.log(`hanish`);
+}
