@@ -4,7 +4,7 @@ function abcd()
     alert('hey this is the data');
 }
 
-function bramchCheck()
+function data()
 {
-    alert('branch check');
+    alert('swich and check the changes')
 }
